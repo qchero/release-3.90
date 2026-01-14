@@ -1,0 +1,176 @@
+using System;
+using System.Text;
+using Nop.Plugin.Shipping.Fedex.Domain;
+using Nop.Plugin.Shipping.Fedex.Models;
+using Nop.Services;
+using Nop.Services.Configuration;
+using Nop.Services.Localization;
+using Nop.Web.Framework.Controllers;
+using Microsoft.AspNetCore.Mvc;
+
+using Microsoft.AspNetCore.Mvc.ModelBinding;
+
+
+namespace Nop.Plugin.Shipping.Fedex.Controllers
+{
+    [AdminAuthorize]
+    public class ShippingFedexController : BasePluginController
+    {
+        private readonly FedexSettings _fedexSettings;
+        private readonly ISettingService _settingService;
+        private readonly ILocalizationService _localizationService;
+
+        public ShippingFedexController(FedexSettings fedexSettings,
+            ISettingService settingService,
+            ILocalizationService localizationService)
+        {
+            this._fedexSettings = fedexSettings;
+            this._settingService = settingService;
+            this._localizationService = localizationService;
+        }
+
+        /* Added by CTA: This attribute is not available anymore. An alternative is using ViewComponents:
+Sample:
+
+public class SampleViewComponent : ViewComponent
+    {
+        private readonly InjectedService _injectedService;
+
+        public SampleViewComponent (InjectedService injectedService)
+        {
+            _injectedService = injectedService;
+        }
+
+
+       public IViewComponentResult Invoke(int parameter)
+        {
+            var object = _injectedService.SampleFunction(parameter);
+        // No name is specified, returns the view SampleView (same name as component)
+            return View(object);
+        }
+    }
+
+Then use this to call the view component from any view:
+
+    @await Component.InvokeAsync("SampleView", new { parameter = ""})
+
+https://docs.microsoft.com/en-us/aspnet/core/mvc/views/view-components?view=aspnetcore-3.1 */
+[ChildActionOnly]
+        public ActionResult Configure()
+        {
+            var model = new FedexShippingModel();
+            model.Url = _fedexSettings.Url;
+            model.Key = _fedexSettings.Key;
+            model.Password = _fedexSettings.Password;
+            model.AccountNumber = _fedexSettings.AccountNumber;
+            model.MeterNumber = _fedexSettings.MeterNumber;
+            model.DropoffType = Convert.ToInt32(_fedexSettings.DropoffType);
+            model.AvailableDropOffTypes = _fedexSettings.DropoffType.ToSelectList();
+            model.UseResidentialRates = _fedexSettings.UseResidentialRates;
+            model.ApplyDiscounts = _fedexSettings.ApplyDiscounts;
+            model.AdditionalHandlingCharge = _fedexSettings.AdditionalHandlingCharge;
+            model.PackingPackageVolume = _fedexSettings.PackingPackageVolume;
+            model.PackingType = Convert.ToInt32(_fedexSettings.PackingType);
+            model.PackingTypeValues = _fedexSettings.PackingType.ToSelectList();
+            model.PassDimensions = _fedexSettings.PassDimensions;
+
+
+            var services = new FedexServices();
+            // Load service names
+            string carrierServicesOfferedDomestic = _fedexSettings.CarrierServicesOffered;
+            foreach (string service in services.Services)
+                model.AvailableCarrierServices.Add(service);
+
+            if (!String.IsNullOrEmpty(carrierServicesOfferedDomestic))
+                foreach (string service in services.Services)
+                {
+                    string serviceId = FedexServices.GetServiceId(service);
+                    if (!String.IsNullOrEmpty(serviceId))
+                    {
+                        if (carrierServicesOfferedDomestic.Contains(serviceId))
+                            model.CarrierServicesOffered.Add(service);
+                    }
+                }
+
+            return View("~/Plugins/Shipping.Fedex/Views/Configure.cshtml", model);
+        }
+
+        [HttpPost]
+        /* Added by CTA: This attribute is not available anymore. An alternative is using ViewComponents:
+Sample:
+
+public class SampleViewComponent : ViewComponent
+    {
+        private readonly InjectedService _injectedService;
+
+        public SampleViewComponent (InjectedService injectedService)
+        {
+            _injectedService = injectedService;
+        }
+
+
+       public IViewComponentResult Invoke(int parameter)
+        {
+            var object = _injectedService.SampleFunction(parameter);
+        // No name is specified, returns the view SampleView (same name as component)
+            return View(object);
+        }
+    }
+
+Then use this to call the view component from any view:
+
+    @await Component.InvokeAsync("SampleView", new { parameter = ""})
+
+https://docs.microsoft.com/en-us/aspnet/core/mvc/views/view-components?view=aspnetcore-3.1 */
+[ChildActionOnly]
+        public ActionResult Configure(FedexShippingModel model)
+        {
+            if (!ModelState.IsValid)
+            {
+                return Configure();
+            }
+
+            //save settings
+            _fedexSettings.Url = model.Url;
+            _fedexSettings.Key = model.Key;
+            _fedexSettings.Password = model.Password;
+            _fedexSettings.AccountNumber = model.AccountNumber;
+            _fedexSettings.MeterNumber = model.MeterNumber;
+            _fedexSettings.DropoffType = (DropoffType)model.DropoffType;
+            _fedexSettings.UseResidentialRates = model.UseResidentialRates;
+            _fedexSettings.ApplyDiscounts = model.ApplyDiscounts;
+            _fedexSettings.AdditionalHandlingCharge = model.AdditionalHandlingCharge;
+            _fedexSettings.PackingPackageVolume = model.PackingPackageVolume;
+            _fedexSettings.PackingType = (PackingType)model.PackingType;
+            _fedexSettings.PassDimensions = model.PassDimensions;
+
+
+
+            // Save selected services
+            var carrierServicesOfferedDomestic = new StringBuilder();
+            int carrierServicesDomesticSelectedCount = 0;
+            if (model.CheckedCarrierServices != null)
+            {
+                foreach (var cs in model.CheckedCarrierServices)
+                {
+                    carrierServicesDomesticSelectedCount++;
+                    string serviceId = FedexServices.GetServiceId(cs);
+                    if (!String.IsNullOrEmpty(serviceId))
+                        carrierServicesOfferedDomestic.AppendFormat("{0}:", serviceId);
+                }
+            }
+            // Add default options if no services were selected
+            if (carrierServicesDomesticSelectedCount == 0)
+                _fedexSettings.CarrierServicesOffered = "FEDEX_2_DAY:PRIORITY_OVERNIGHT:FEDEX_GROUND:GROUND_HOME_DELIVERY:INTERNATIONAL_ECONOMY";
+            else
+                _fedexSettings.CarrierServicesOffered = carrierServicesOfferedDomestic.ToString();
+
+
+            _settingService.SaveSetting(_fedexSettings);
+
+            SuccessNotification(_localizationService.GetResource("Admin.Plugins.Saved"));
+
+            return Configure();
+        }
+    }
+}

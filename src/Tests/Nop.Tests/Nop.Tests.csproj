@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Nop.Tests</AssemblyName>
+    <OutputType>Library</OutputType>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RootNamespace>Nop.Tests</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Libraries/Nop.Core/Nop.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+</Project>

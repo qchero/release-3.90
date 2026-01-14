@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Nop.Web.MVC.Tests</AssemblyName>
+    <OutputType>Library</OutputType>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RootNamespace>Nop.Web.MVC.Tests</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.SystemWebAdapters" Version="1.4.0" />
+    <PackageReference Include="Microsoft.Bcl.Build" Version="1.0.21" />
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+    <PackageReference Include="AutoMapper" Version="15.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Libraries/Nop.Core/Nop.Core.csproj" />
+    <ProjectReference Include="../../Libraries/Nop.Data/Nop.Data.csproj" />
+    <ProjectReference Include="../../Libraries/Nop.Services/Nop.Services.csproj" />
+    <ProjectReference Include="../../Presentation/Nop.Web.Framework/Nop.Web.Framework.csproj" />
+    <ProjectReference Include="../../Presentation/Nop.Web/Nop.Web.csproj" />
+    <ProjectReference Include="../Nop.Tests/Nop.Tests.csproj" />
+    <ProjectReference Include="../../Presentation/Nop.Web/Administration/Nop.Admin.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+</Project>

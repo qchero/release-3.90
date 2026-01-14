@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Nop.Data</AssemblyName>
+    <OutputType>Library</OutputType>
+    <PostBuildEvent></PostBuildEvent>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RootNamespace>Nop.Data</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="app.config"></None>
+    <None Include="packages.config"></None>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="EntityFramework.SqlServerCompact" Version="6.5.1"></PackageReference>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.0"></PackageReference>
+    <PackageReference Include="EntityFramework" Version="6.5.1"></PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Nop.Core/Nop.Core.csproj"></ProjectReference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,2099 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Nop.Web
+build_property.RootNamespace = Nop.Web
+build_property.ProjectDir = /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/wwwroot/Themes/DefaultClean/Views/Shared/Head.cshtml]
+build_metadata.AdditionalFiles.TargetPath = d3d3cm9vdC9UaGVtZXMvRGVmYXVsdENsZWFuL1ZpZXdzL1NoYXJlZC9IZWFkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ActivityLog/ListLogs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWN0aXZpdHlMb2cvTGlzdExvZ3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ActivityLog/ListTypes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWN0aXZpdHlMb2cvTGlzdFR5cGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/AddressAttribute/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWRkcmVzc0F0dHJpYnV0ZS9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/AddressAttribute/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWRkcmVzc0F0dHJpYnV0ZS9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/AddressAttribute/ListBlock.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWRkcmVzc0F0dHJpYnV0ZS9MaXN0QmxvY2suY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/AddressAttribute/ValueCreatePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWRkcmVzc0F0dHJpYnV0ZS9WYWx1ZUNyZWF0ZVBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/AddressAttribute/ValueEditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWRkcmVzc0F0dHJpYnV0ZS9WYWx1ZUVkaXRQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/AddressAttribute/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWRkcmVzc0F0dHJpYnV0ZS9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/AddressAttribute/_CreateOrUpdateValue.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWRkcmVzc0F0dHJpYnV0ZS9fQ3JlYXRlT3JVcGRhdGVWYWx1ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Affiliate/AffiliatedOrderList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWZmaWxpYXRlL0FmZmlsaWF0ZWRPcmRlckxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Affiliate/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWZmaWxpYXRlL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Affiliate/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWZmaWxpYXRlL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Affiliate/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWZmaWxpYXRlL0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Affiliate/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQWZmaWxpYXRlL19DcmVhdGVPclVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Blog/Comments.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQmxvZy9Db21tZW50cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Blog/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQmxvZy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Blog/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQmxvZy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Blog/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQmxvZy9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Blog/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQmxvZy9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Campaign/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2FtcGFpZ24vQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Campaign/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2FtcGFpZ24vRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Campaign/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2FtcGFpZ24vTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Campaign/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2FtcGFpZ24vX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Category/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2F0ZWdvcnkvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Category/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2F0ZWdvcnkvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Category/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2F0ZWdvcnkvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Category/ProductAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2F0ZWdvcnkvUHJvZHVjdEFkZFBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Category/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2F0ZWdvcnkvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CheckoutAttribute/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2hlY2tvdXRBdHRyaWJ1dGUvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CheckoutAttribute/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2hlY2tvdXRBdHRyaWJ1dGUvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CheckoutAttribute/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2hlY2tvdXRBdHRyaWJ1dGUvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CheckoutAttribute/ValueCreatePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2hlY2tvdXRBdHRyaWJ1dGUvVmFsdWVDcmVhdGVQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CheckoutAttribute/ValueEditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2hlY2tvdXRBdHRyaWJ1dGUvVmFsdWVFZGl0UG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CheckoutAttribute/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2hlY2tvdXRBdHRyaWJ1dGUvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CheckoutAttribute/_CreateOrUpdateValue.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ2hlY2tvdXRBdHRyaWJ1dGUvX0NyZWF0ZU9yVXBkYXRlVmFsdWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Common/AclDisabledWarning.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ29tbW9uL0FjbERpc2FibGVkV2FybmluZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Common/LanguageSelector.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ29tbW9uL0xhbmd1YWdlU2VsZWN0b3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Common/Maintenance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ29tbW9uL01haW50ZW5hbmNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Common/MultistoreDisabledWarning.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ29tbW9uL011bHRpc3RvcmVEaXNhYmxlZFdhcm5pbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Common/PopularSearchTermsReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ29tbW9uL1BvcHVsYXJTZWFyY2hUZXJtc1JlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Common/SeNames.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ29tbW9uL1NlTmFtZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Common/SystemInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ29tbW9uL1N5c3RlbUluZm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Common/Warnings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ29tbW9uL1dhcm5pbmdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Country/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ291bnRyeS9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Country/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ291bnRyeS9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Country/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ291bnRyeS9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Country/StateCreatePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ291bnRyeS9TdGF0ZUNyZWF0ZVBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Country/StateEditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ291bnRyeS9TdGF0ZUVkaXRQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Country/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ291bnRyeS9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Country/_CreateOrUpdateState.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ291bnRyeS9fQ3JlYXRlT3JVcGRhdGVTdGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Currency/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VycmVuY3kvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Currency/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VycmVuY3kvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Currency/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VycmVuY3kvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Currency/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VycmVuY3kvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/AddressCreate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvQWRkcmVzc0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/AddressEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvQWRkcmVzc0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/CustomerStatistics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvQ3VzdG9tZXJTdGF0aXN0aWNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/ReportRegisteredCustomers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvUmVwb3J0UmVnaXN0ZXJlZEN1c3RvbWVycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/Reports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvUmVwb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/_CreateOrUpdateAddress.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvX0NyZWF0ZU9yVXBkYXRlQWRkcmVzcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/_CustomerAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvX0N1c3RvbWVyQXR0cmlidXRlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/_ReportBestCustomersByNumberOfOrders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvX1JlcG9ydEJlc3RDdXN0b21lcnNCeU51bWJlck9mT3JkZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Customer/_ReportBestCustomersByOrderTotal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXIvX1JlcG9ydEJlc3RDdXN0b21lcnNCeU9yZGVyVG90YWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerAttribute/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJBdHRyaWJ1dGUvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerAttribute/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJBdHRyaWJ1dGUvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerAttribute/ListBlock.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJBdHRyaWJ1dGUvTGlzdEJsb2NrLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerAttribute/ValueCreatePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJBdHRyaWJ1dGUvVmFsdWVDcmVhdGVQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerAttribute/ValueEditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJBdHRyaWJ1dGUvVmFsdWVFZGl0UG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerAttribute/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJBdHRyaWJ1dGUvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerAttribute/_CreateOrUpdateValue.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJBdHRyaWJ1dGUvX0NyZWF0ZU9yVXBkYXRlVmFsdWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerRole/AssociateProductToCustomerRolePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJSb2xlL0Fzc29jaWF0ZVByb2R1Y3RUb0N1c3RvbWVyUm9sZVBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerRole/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJSb2xlL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerRole/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJSb2xlL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerRole/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJSb2xlL0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/CustomerRole/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvQ3VzdG9tZXJSb2xlL19DcmVhdGVPclVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Discount/CategoryAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRGlzY291bnQvQ2F0ZWdvcnlBZGRQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Discount/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRGlzY291bnQvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Discount/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRGlzY291bnQvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Discount/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRGlzY291bnQvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Discount/ManufacturerAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRGlzY291bnQvTWFudWZhY3R1cmVyQWRkUG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Discount/ProductAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRGlzY291bnQvUHJvZHVjdEFkZFBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Discount/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRGlzY291bnQvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/EmailAccount/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRW1haWxBY2NvdW50L0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/EmailAccount/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRW1haWxBY2NvdW50L0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/EmailAccount/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRW1haWxBY2NvdW50L0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/EmailAccount/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRW1haWxBY2NvdW50L19DcmVhdGVPclVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ExternalAuthentication/ConfigureMethod.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRXh0ZXJuYWxBdXRoZW50aWNhdGlvbi9Db25maWd1cmVNZXRob2QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ExternalAuthentication/Methods.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRXh0ZXJuYWxBdXRoZW50aWNhdGlvbi9NZXRob2RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Forum/CreateForum.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRm9ydW0vQ3JlYXRlRm9ydW0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Forum/CreateForumGroup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRm9ydW0vQ3JlYXRlRm9ydW1Hcm91cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Forum/EditForum.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRm9ydW0vRWRpdEZvcnVtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Forum/EditForumGroup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRm9ydW0vRWRpdEZvcnVtR3JvdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Forum/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRm9ydW0vTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Forum/_CreateOrUpdateForum.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRm9ydW0vX0NyZWF0ZU9yVXBkYXRlRm9ydW0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Forum/_CreateOrUpdateForumGroup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvRm9ydW0vX0NyZWF0ZU9yVXBkYXRlRm9ydW1Hcm91cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/GiftCard/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvR2lmdENhcmQvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/GiftCard/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvR2lmdENhcmQvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/GiftCard/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvR2lmdENhcmQvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/GiftCard/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvR2lmdENhcmQvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Home/CommonStatistics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvSG9tZS9Db21tb25TdGF0aXN0aWNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Home/NopCommerceNews.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvSG9tZS9Ob3BDb21tZXJjZU5ld3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Jbimages/Upload.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvSmJpbWFnZXMvVXBsb2FkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Language/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTGFuZ3VhZ2UvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Language/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTGFuZ3VhZ2UvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Language/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTGFuZ3VhZ2UvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Language/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTGFuZ3VhZ2UvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Log/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTG9nL0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Log/View.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTG9nL1ZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Manufacturer/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWFudWZhY3R1cmVyL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Manufacturer/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWFudWZhY3R1cmVyL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Manufacturer/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWFudWZhY3R1cmVyL0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Manufacturer/ProductAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWFudWZhY3R1cmVyL1Byb2R1Y3RBZGRQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Manufacturer/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWFudWZhY3R1cmVyL19DcmVhdGVPclVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Measure/Dimensions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWVhc3VyZS9EaW1lbnNpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Measure/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWVhc3VyZS9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Measure/Weights.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWVhc3VyZS9XZWlnaHRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/MessageTemplate/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWVzc2FnZVRlbXBsYXRlL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/MessageTemplate/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWVzc2FnZVRlbXBsYXRlL0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/MessageTemplate/TestTemplate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWVzc2FnZVRlbXBsYXRlL1Rlc3RUZW1wbGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/MessageTemplate/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTWVzc2FnZVRlbXBsYXRlL19DcmVhdGVPclVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/News/Comments.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTmV3cy9Db21tZW50cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/News/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTmV3cy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/News/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTmV3cy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/News/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTmV3cy9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/News/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTmV3cy9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/NewsLetterSubscription/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvTmV3c0xldHRlclN1YnNjcmlwdGlvbi9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/OnlineCustomer/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT25saW5lQ3VzdG9tZXIvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/AddProductToOrder.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvQWRkUHJvZHVjdFRvT3JkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/AddProductToOrderDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvQWRkUHJvZHVjdFRvT3JkZXJEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/AddressEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvQWRkcmVzc0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/AddShipment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvQWRkU2hpcG1lbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/BestsellersBriefReportByAmount.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvQmVzdHNlbGxlcnNCcmllZlJlcG9ydEJ5QW1vdW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/BestsellersBriefReportByQuantity.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvQmVzdHNlbGxlcnNCcmllZlJlcG9ydEJ5UXVhbnRpdHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/BestsellersReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvQmVzdHNlbGxlcnNSZXBvcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/CountryReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvQ291bnRyeVJlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/LatestOrders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvTGF0ZXN0T3JkZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/NeverSoldReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvTmV2ZXJTb2xkUmVwb3J0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/OrderAverageReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvT3JkZXJBdmVyYWdlUmVwb3J0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/OrderIncompleteReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvT3JkZXJJbmNvbXBsZXRlUmVwb3J0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/OrderStatistics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvT3JkZXJTdGF0aXN0aWNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/PartiallyRefundOrderPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvUGFydGlhbGx5UmVmdW5kT3JkZXJQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/ShipmentDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvU2hpcG1lbnREZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/ShipmentList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvU2hpcG1lbnRMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/UploadLicenseFilePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvVXBsb2FkTGljZW5zZUZpbGVQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_CreateOrUpdateAddress.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX0NyZWF0ZU9yVXBkYXRlQWRkcmVzcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_OrderDetails.Billing.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX09yZGVyRGV0YWlscy5CaWxsaW5nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_OrderDetails.Info.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX09yZGVyRGV0YWlscy5JbmZvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_OrderDetails.Notes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX09yZGVyRGV0YWlscy5Ob3Rlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_OrderDetails.Products.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX09yZGVyRGV0YWlscy5Qcm9kdWN0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_OrderDetails.Shipping.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX09yZGVyRGV0YWlscy5TaGlwcGluZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_ProductAddAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX1Byb2R1Y3RBZGRBdHRyaWJ1dGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_ProductAddGiftCardInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX1Byb2R1Y3RBZGRHaWZ0Q2FyZEluZm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Order/_ProductAddRentalInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvT3JkZXIvX1Byb2R1Y3RBZGRSZW50YWxJbmZvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Payment/ConfigureMethod.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUGF5bWVudC9Db25maWd1cmVNZXRob2QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Payment/MethodRestrictions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUGF5bWVudC9NZXRob2RSZXN0cmljdGlvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Payment/Methods.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUGF5bWVudC9NZXRob2RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Plugin/ConfigureMiscPlugin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUGx1Z2luL0NvbmZpZ3VyZU1pc2NQbHVnaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Plugin/EditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUGx1Z2luL0VkaXRQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Plugin/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUGx1Z2luL0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Plugin/OfficialFeed.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUGx1Z2luL09mZmljaWFsRmVlZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Plugin/_CreateOrUpdatePlugin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUGx1Z2luL19DcmVhdGVPclVwZGF0ZVBsdWdpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Poll/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUG9sbC9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Poll/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUG9sbC9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Poll/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUG9sbC9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Poll/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUG9sbC9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/AddAttributeCombinationPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9BZGRBdHRyaWJ1dGVDb21iaW5hdGlvblBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/AssociatedProductAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Bc3NvY2lhdGVkUHJvZHVjdEFkZFBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/AssociateProductToAttributeValuePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Bc3NvY2lhdGVQcm9kdWN0VG9BdHRyaWJ1dGVWYWx1ZVBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/BulkEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9CdWxrRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/CrossSellProductAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Dcm9zc1NlbGxQcm9kdWN0QWRkUG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/EditAttributeValues.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9FZGl0QXR0cmlidXRlVmFsdWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/EditProductTag.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9FZGl0UHJvZHVjdFRhZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/LowStockReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Mb3dTdG9ja1JlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/ProductAttributeConditionPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Qcm9kdWN0QXR0cmlidXRlQ29uZGl0aW9uUG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/ProductAttributeValidationRulesPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Qcm9kdWN0QXR0cmlidXRlVmFsaWRhdGlvblJ1bGVzUG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/ProductAttributeValueCreatePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Qcm9kdWN0QXR0cmlidXRlVmFsdWVDcmVhdGVQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/ProductAttributeValueEditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Qcm9kdWN0QXR0cmlidXRlVmFsdWVFZGl0UG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/ProductTags.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9Qcm9kdWN0VGFncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/RelatedProductAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9SZWxhdGVkUHJvZHVjdEFkZFBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/RequiredProductAddPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9SZXF1aXJlZFByb2R1Y3RBZGRQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/TierPriceCreatePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9UaWVyUHJpY2VDcmVhdGVQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/TierPriceEditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9UaWVyUHJpY2VFZGl0UG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdate.Info.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGUuSW5mby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdate.Pictures.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGUuUGljdHVyZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdate.ProductAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGUuUHJvZHVjdEF0dHJpYnV0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdate.PurchasedWithOrders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGUuUHVyY2hhc2VkV2l0aE9yZGVycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdate.SEO.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGUuU0VPLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdate.SpecificationAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGUuU3BlY2lmaWNhdGlvbkF0dHJpYnV0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdate._StockQuantityHistory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGUuX1N0b2NrUXVhbnRpdHlIaXN0b3J5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdateProductAttributeValue.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGVQcm9kdWN0QXR0cmlidXRlVmFsdWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdateProductTag.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGVQcm9kdWN0VGFnLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_CreateOrUpdateTierPrice.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fQ3JlYXRlT3JVcGRhdGVUaWVyUHJpY2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_ProductAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fUHJvZHVjdEF0dHJpYnV0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Product/_ProductEditorSettingsModal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdC9fUHJvZHVjdEVkaXRvclNldHRpbmdzTW9kYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductAttribute/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdEF0dHJpYnV0ZS9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductAttribute/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdEF0dHJpYnV0ZS9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductAttribute/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdEF0dHJpYnV0ZS9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductAttribute/PredefinedProductAttributeValueCreatePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdEF0dHJpYnV0ZS9QcmVkZWZpbmVkUHJvZHVjdEF0dHJpYnV0ZVZhbHVlQ3JlYXRlUG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductAttribute/PredefinedProductAttributeValueEditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdEF0dHJpYnV0ZS9QcmVkZWZpbmVkUHJvZHVjdEF0dHJpYnV0ZVZhbHVlRWRpdFBvcHVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductAttribute/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdEF0dHJpYnV0ZS9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductAttribute/_CreateOrUpdatePredefinedProductAttributeValue.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdEF0dHJpYnV0ZS9fQ3JlYXRlT3JVcGRhdGVQcmVkZWZpbmVkUHJvZHVjdEF0dHJpYnV0ZVZhbHVlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductReview/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdFJldmlldy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductReview/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdFJldmlldy9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ProductReview/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUHJvZHVjdFJldmlldy9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/QueuedEmail/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUXVldWVkRW1haWwvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/QueuedEmail/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUXVldWVkRW1haWwvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/QueuedEmail/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUXVldWVkRW1haWwvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/RecurringPayment/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUmVjdXJyaW5nUGF5bWVudC9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/RecurringPayment/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUmVjdXJyaW5nUGF5bWVudC9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/RecurringPayment/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUmVjdXJyaW5nUGF5bWVudC9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ReturnRequest/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUmV0dXJuUmVxdWVzdC9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ReturnRequest/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUmV0dXJuUmVxdWVzdC9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ReturnRequest/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvUmV0dXJuUmVxdWVzdC9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ScheduleTask/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2NoZWR1bGVUYXNrL0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Security/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2VjdXJpdHkvQWNjZXNzRGVuaWVkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Security/Permissions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2VjdXJpdHkvUGVybWlzc2lvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/AllSettings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9BbGxTZXR0aW5ncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Blog.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9CbG9nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Catalog.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9DYXRhbG9nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/CustomerUser.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9DdXN0b21lclVzZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Forum.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9Gb3J1bS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/GeneralCommon.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9HZW5lcmFsQ29tbW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Media.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9NZWRpYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Mode.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9Nb2RlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/News.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9OZXdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Order.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9PcmRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/ReturnRequestActionCreate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9SZXR1cm5SZXF1ZXN0QWN0aW9uQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/ReturnRequestActionEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9SZXR1cm5SZXF1ZXN0QWN0aW9uRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/ReturnRequestReasonCreate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9SZXR1cm5SZXF1ZXN0UmVhc29uQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/ReturnRequestReasonEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9SZXR1cm5SZXF1ZXN0UmVhc29uRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/RewardPoints.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9SZXdhcmRQb2ludHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Shipping.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9TaGlwcGluZy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/ShoppingCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9TaG9wcGluZ0NhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/StoreScopeConfiguration.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9TdG9yZVNjb3BlQ29uZmlndXJhdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Tax.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9UYXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/Vendor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9WZW5kb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/_CreateOrUpdate.ReturnRequestAction.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9fQ3JlYXRlT3JVcGRhdGUuUmV0dXJuUmVxdWVzdEFjdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/_CreateOrUpdate.ReturnRequestReason.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9fQ3JlYXRlT3JVcGRhdGUuUmV0dXJuUmVxdWVzdFJlYXNvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/_ReturnRequestActions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9fUmV0dXJuUmVxdWVzdEFjdGlvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Setting/_ReturnRequestReasons.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2V0dGluZy9fUmV0dXJuUmVxdWVzdFJlYXNvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/Confirm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0NvbmZpcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/Address.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9BZGRyZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/Date.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/DateNullable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EYXRlTnVsbGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/DateTime.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EYXRlVGltZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/DateTimeNullable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EYXRlVGltZU51bGxhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/Decimal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EZWNpbWFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/DecimalNullable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9EZWNpbWFsTnVsbGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/Double.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9Eb3VibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/Download.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9Eb3dubG9hZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/Int32.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9JbnQzMi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/Int32Nullable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9JbnQzMk51bGxhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/MultiSelect.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9NdWx0aVNlbGVjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/Picture.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9QaWN0dXJlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/EditorTemplates/RichEditor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL0VkaXRvclRlbXBsYXRlcy9SaWNoRWRpdG9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/Menu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL01lbnUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/Notifications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL05vdGlmaWNhdGlvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/_AddressAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL19BZGRyZXNzQXR0cmlidXRlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/_AdminLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL19BZG1pbkxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/_AdminPopupLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL19BZG1pblBvcHVwTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shared/_GridPagerMessages.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hhcmVkL19HcmlkUGFnZXJNZXNzYWdlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/ConfigurePickupPointProvider.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvQ29uZmlndXJlUGlja3VwUG9pbnRQcm92aWRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/ConfigureProvider.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvQ29uZmlndXJlUHJvdmlkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/CreateDeliveryDate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvQ3JlYXRlRGVsaXZlcnlEYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/CreateMethod.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvQ3JlYXRlTWV0aG9kLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/CreateProductAvailabilityRange.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvQ3JlYXRlUHJvZHVjdEF2YWlsYWJpbGl0eVJhbmdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/CreateWarehouse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvQ3JlYXRlV2FyZWhvdXNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/DatesAndRanges.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvRGF0ZXNBbmRSYW5nZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/EditDeliveryDate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvRWRpdERlbGl2ZXJ5RGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/EditMethod.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvRWRpdE1ldGhvZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/EditProductAvailabilityRange.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvRWRpdFByb2R1Y3RBdmFpbGFiaWxpdHlSYW5nZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/EditWarehouse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvRWRpdFdhcmVob3VzZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/Methods.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvTWV0aG9kcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/PickupPointProviders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvUGlja3VwUG9pbnRQcm92aWRlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/Providers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvUHJvdmlkZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/Restrictions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvUmVzdHJpY3Rpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/Warehouses.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvV2FyZWhvdXNlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/_CreateOrUpdateDeliveryDate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvX0NyZWF0ZU9yVXBkYXRlRGVsaXZlcnlEYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/_CreateOrUpdateMethod.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvX0NyZWF0ZU9yVXBkYXRlTWV0aG9kLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/_CreateOrUpdateProductAvailabilityRange.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvX0NyZWF0ZU9yVXBkYXRlUHJvZHVjdEF2YWlsYWJpbGl0eVJhbmdlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Shipping/_CreateOrUpdateWarehouse.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hpcHBpbmcvX0NyZWF0ZU9yVXBkYXRlV2FyZWhvdXNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ShoppingCart/CurrentCarts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hvcHBpbmdDYXJ0L0N1cnJlbnRDYXJ0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/ShoppingCart/CurrentWishlists.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU2hvcHBpbmdDYXJ0L0N1cnJlbnRXaXNobGlzdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/SpecificationAttribute/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3BlY2lmaWNhdGlvbkF0dHJpYnV0ZS9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/SpecificationAttribute/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3BlY2lmaWNhdGlvbkF0dHJpYnV0ZS9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/SpecificationAttribute/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3BlY2lmaWNhdGlvbkF0dHJpYnV0ZS9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/SpecificationAttribute/OptionCreatePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3BlY2lmaWNhdGlvbkF0dHJpYnV0ZS9PcHRpb25DcmVhdGVQb3B1cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/SpecificationAttribute/OptionEditPopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3BlY2lmaWNhdGlvbkF0dHJpYnV0ZS9PcHRpb25FZGl0UG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/SpecificationAttribute/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3BlY2lmaWNhdGlvbkF0dHJpYnV0ZS9fQ3JlYXRlT3JVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/SpecificationAttribute/_CreateOrUpdateOption.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3BlY2lmaWNhdGlvbkF0dHJpYnV0ZS9fQ3JlYXRlT3JVcGRhdGVPcHRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Store/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3RvcmUvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Store/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3RvcmUvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Store/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3RvcmUvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Store/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvU3RvcmUvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Tax/Categories.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVGF4L0NhdGVnb3JpZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Tax/ConfigureProvider.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVGF4L0NvbmZpZ3VyZVByb3ZpZGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Tax/Providers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVGF4L1Byb3ZpZGVycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Template/CategoryTemplates.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVGVtcGxhdGUvQ2F0ZWdvcnlUZW1wbGF0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Template/ManufacturerTemplates.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVGVtcGxhdGUvTWFudWZhY3R1cmVyVGVtcGxhdGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Template/ProductTemplates.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVGVtcGxhdGUvUHJvZHVjdFRlbXBsYXRlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Template/TopicTemplates.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVGVtcGxhdGUvVG9waWNUZW1wbGF0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Topic/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVG9waWMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Topic/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVG9waWMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Topic/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVG9waWMvTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Topic/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVG9waWMvX0NyZWF0ZU9yVXBkYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Vendor/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVmVuZG9yL0NyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Vendor/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVmVuZG9yL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Vendor/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVmVuZG9yL0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Vendor/_CreateOrUpdate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvVmVuZG9yL19DcmVhdGVPclVwZGF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Widget/ConfigureWidget.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvV2lkZ2V0L0NvbmZpZ3VyZVdpZGdldC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Widget/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvV2lkZ2V0L0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/Widget/WidgetsByZone.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvV2lkZ2V0L1dpZGdldHNCeVpvbmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Administration/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5pc3RyYXRpb24vVmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/BackInStockSubscription/CustomerSubscriptions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmFja0luU3RvY2tTdWJzY3JpcHRpb24vQ3VzdG9tZXJTdWJzY3JpcHRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/BackInStockSubscription/SubscribePopup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmFja0luU3RvY2tTdWJzY3JpcHRpb24vU3Vic2NyaWJlUG9wdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Blog/BlogMonths.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmxvZy9CbG9nTW9udGhzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Blog/BlogPost.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmxvZy9CbG9nUG9zdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Blog/BlogTags.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmxvZy9CbG9nVGFncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Blog/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQmxvZy9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/ActiveDiscussions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL0FjdGl2ZURpc2N1c3Npb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/ActiveDiscussionsSmall.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL0FjdGl2ZURpc2N1c3Npb25zU21hbGwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/CustomerForumSubscriptions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL0N1c3RvbWVyRm9ydW1TdWJzY3JpcHRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/Forum.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL0ZvcnVtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/ForumBreadcrumb.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL0ZvcnVtQnJlYWRjcnVtYi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/ForumGroup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL0ZvcnVtR3JvdXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/LastPost.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL0xhc3RQb3N0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/PostCreate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL1Bvc3RDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/PostEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL1Bvc3RFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/Search.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL1NlYXJjaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/Topic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL1RvcGljLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/TopicCreate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL1RvcGljQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/TopicEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL1RvcGljRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/TopicMove.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL1RvcGljTW92ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/_ActiveTopics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL19BY3RpdmVUb3BpY3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/_CreateUpdatePost.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL19DcmVhdGVVcGRhdGVQb3N0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/_CreateUpdateTopic.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL19DcmVhdGVVcGRhdGVUb3BpYy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/_ForumGroup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL19Gb3J1bUdyb3VwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/_ForumHeader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL19Gb3J1bUhlYWRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/_ForumPost.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL19Gb3J1bVBvc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Boards/_SearchBox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQm9hcmRzL19TZWFyY2hCb3guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/CategoryNavigation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9DYXRlZ29yeU5hdmlnYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/CategoryTemplate.ProductsInGridOrLines.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9DYXRlZ29yeVRlbXBsYXRlLlByb2R1Y3RzSW5HcmlkT3JMaW5lcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/HomepageCategories.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9Ib21lcGFnZUNhdGVnb3JpZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/ManufacturerAll.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9NYW51ZmFjdHVyZXJBbGwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/ManufacturerNavigation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9NYW51ZmFjdHVyZXJOYXZpZ2F0aW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/ManufacturerTemplate.ProductsInGridOrLines.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9NYW51ZmFjdHVyZXJUZW1wbGF0ZS5Qcm9kdWN0c0luR3JpZE9yTGluZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/PopularProductTags.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9Qb3B1bGFyUHJvZHVjdFRhZ3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/ProductsByTag.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9Qcm9kdWN0c0J5VGFnLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/ProductTagsAll.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9Qcm9kdWN0VGFnc0FsbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/Search.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9TZWFyY2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/SearchBox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9TZWFyY2hCb3guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/TopMenu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9Ub3BNZW51LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/Vendor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9WZW5kb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/VendorAll.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9WZW5kb3JBbGwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/VendorNavigation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9WZW5kb3JOYXZpZ2F0aW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/_CatalogSelectors.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9fQ2F0YWxvZ1NlbGVjdG9ycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/_FilterPriceBox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9fRmlsdGVyUHJpY2VCb3guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Catalog/_FilterSpecsBox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2F0YWxvZy9fRmlsdGVyU3BlY3NCb3guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/BillingAddress.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvQmlsbGluZ0FkZHJlc3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/CheckoutProgress.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvQ2hlY2tvdXRQcm9ncmVzcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/Completed.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvQ29tcGxldGVkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/Confirm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvQ29uZmlybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/OnePageCheckout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvT25lUGFnZUNoZWNrb3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/OpcBillingAddress.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvT3BjQmlsbGluZ0FkZHJlc3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/OpcConfirmOrder.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvT3BjQ29uZmlybU9yZGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/OpcPaymentInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvT3BjUGF5bWVudEluZm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/OpcPaymentMethods.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvT3BjUGF5bWVudE1ldGhvZHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/OpcShippingAddress.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvT3BjU2hpcHBpbmdBZGRyZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/OpcShippingMethods.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvT3BjU2hpcHBpbmdNZXRob2RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/PaymentInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvUGF5bWVudEluZm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/PaymentMethod.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvUGF5bWVudE1ldGhvZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/ShippingAddress.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvU2hpcHBpbmdBZGRyZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Checkout/ShippingMethod.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ2hlY2tvdXQvU2hpcHBpbmdNZXRob2QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/AdminHeaderLinks.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0FkbWluSGVhZGVyTGlua3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/ContactUs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0NvbnRhY3RVcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/ContactVendor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0NvbnRhY3RWZW5kb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/CurrencySelector.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0N1cnJlbmN5U2VsZWN0b3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/EuCookieLaw.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0V1Q29va2llTGF3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/Favicon.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0Zhdmljb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/Footer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0Zvb3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/HeaderLinks.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0hlYWRlckxpbmtzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/JavaScriptDisabledWarning.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0phdmFTY3JpcHREaXNhYmxlZFdhcm5pbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/LanguageSelector.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0xhbmd1YWdlU2VsZWN0b3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/Logo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL0xvZ28uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/PageNotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL1BhZ2VOb3RGb3VuZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/Sitemap.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL1NpdGVtYXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/Social.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL1NvY2lhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/StoreClosed.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL1N0b3JlQ2xvc2VkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/StoreThemeSelector.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL1N0b3JlVGhlbWVTZWxlY3Rvci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Common/TaxTypeSelector.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29tbW9uL1RheFR5cGVTZWxlY3Rvci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/AccountActivation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvQWNjb3VudEFjdGl2YXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/AddressAdd.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvQWRkcmVzc0FkZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/AddressEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvQWRkcmVzc0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/Addresses.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvQWRkcmVzc2VzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/Avatar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvQXZhdGFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvQ2hhbmdlUGFzc3dvcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/CustomerNavigation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvQ3VzdG9tZXJOYXZpZ2F0aW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/DownloadableProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvRG93bmxvYWRhYmxlUHJvZHVjdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/EmailRevalidation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvRW1haWxSZXZhbGlkYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/Info.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvSW5mby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/PasswordRecovery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvUGFzc3dvcmRSZWNvdmVyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/PasswordRecoveryConfirm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvUGFzc3dvcmRSZWNvdmVyeUNvbmZpcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvUmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/RegisterResult.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvUmVnaXN0ZXJSZXN1bHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/UserAgreement.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvVXNlckFncmVlbWVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/_CheckUsernameAvailability.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvX0NoZWNrVXNlcm5hbWVBdmFpbGFiaWxpdHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/_CustomerAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvX0N1c3RvbWVyQXR0cmlidXRlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/_ExternalAuthentication.AssociateMessage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvX0V4dGVybmFsQXV0aGVudGljYXRpb24uQXNzb2NpYXRlTWVzc2FnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Customer/_ExternalAuthentication.Errors.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXIvX0V4dGVybmFsQXV0aGVudGljYXRpb24uRXJyb3JzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ExternalAuthentication/ExternalMethods.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXh0ZXJuYWxBdXRoZW50aWNhdGlvbi9FeHRlcm5hbE1ldGhvZHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Install/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSW5zdGFsbC9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/News/HomePageNews.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTmV3cy9Ib21lUGFnZU5ld3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/News/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTmV3cy9MaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/News/NewsItem.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTmV3cy9OZXdzSXRlbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Newsletter/NewsletterBox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTmV3c2xldHRlci9OZXdzbGV0dGVyQm94LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Newsletter/SubscriptionActivation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTmV3c2xldHRlci9TdWJzY3JpcHRpb25BY3RpdmF0aW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Order/CustomerOrders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT3JkZXIvQ3VzdG9tZXJPcmRlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Order/CustomerRewardPoints.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT3JkZXIvQ3VzdG9tZXJSZXdhcmRQb2ludHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Order/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT3JkZXIvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Order/ShipmentDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT3JkZXIvU2hpcG1lbnREZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Poll/HomePagePolls.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUG9sbC9Ib21lUGFnZVBvbGxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Poll/PollBlock.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUG9sbC9Qb2xsQmxvY2suY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Poll/_Poll.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUG9sbC9fUG9sbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/PrivateMessages/Inbox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJpdmF0ZU1lc3NhZ2VzL0luYm94LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/PrivateMessages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJpdmF0ZU1lc3NhZ2VzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/PrivateMessages/SendPM.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJpdmF0ZU1lc3NhZ2VzL1NlbmRQTS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/PrivateMessages/SentItems.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJpdmF0ZU1lc3NhZ2VzL1NlbnRJdGVtcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/PrivateMessages/ViewPM.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJpdmF0ZU1lc3NhZ2VzL1ZpZXdQTS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/CompareProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Db21wYXJlUHJvZHVjdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/CrossSellProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Dcm9zc1NlbGxQcm9kdWN0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/CustomerProductReviews.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9DdXN0b21lclByb2R1Y3RSZXZpZXdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/HomepageBestSellers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Ib21lcGFnZUJlc3RTZWxsZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/HomepageProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Ib21lcGFnZVByb2R1Y3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/NewProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9OZXdQcm9kdWN0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/ProductEmailAFriend.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Qcm9kdWN0RW1haWxBRnJpZW5kLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/ProductReviews.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Qcm9kdWN0UmV2aWV3cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/ProductsAlsoPurchased.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Qcm9kdWN0c0Fsc29QdXJjaGFzZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/ProductTemplate.Grouped.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Qcm9kdWN0VGVtcGxhdGUuR3JvdXBlZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/ProductTemplate.Simple.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9Qcm9kdWN0VGVtcGxhdGUuU2ltcGxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/RecentlyViewedProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9SZWNlbnRseVZpZXdlZFByb2R1Y3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/RecentlyViewedProductsBlock.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9SZWNlbnRseVZpZXdlZFByb2R1Y3RzQmxvY2suY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/RelatedProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9SZWxhdGVkUHJvZHVjdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_AddToCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fQWRkVG9DYXJ0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_AddToWishlist.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fQWRkVG9XaXNobGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_Availability.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fQXZhaWxhYmlsaXR5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_BackInStockSubscription.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fQmFja0luU3RvY2tTdWJzY3JpcHRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_CompareProductsButton.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fQ29tcGFyZVByb2R1Y3RzQnV0dG9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_DeliveryInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fRGVsaXZlcnlJbmZvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_Discontinued.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fRGlzY29udGludWVkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_DownloadSample.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fRG93bmxvYWRTYW1wbGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_GiftCardInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fR2lmdENhcmRJbmZvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdEF0dHJpYnV0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductBreadcrumb.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdEJyZWFkY3J1bWIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductDetailsPictures.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdERldGFpbHNQaWN0dXJlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductEmailAFriendButton.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdEVtYWlsQUZyaWVuZEJ1dHRvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductManufacturers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdE1hbnVmYWN0dXJlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductPrice.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdFByaWNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductReviewHelpfulness.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdFJldmlld0hlbHBmdWxuZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductReviewOverview.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdFJldmlld092ZXJ2aWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductSpecifications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdFNwZWNpZmljYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductTags.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdFRhZ3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ProductTierPrices.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUHJvZHVjdFRpZXJQcmljZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_RentalInfo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fUmVudGFsSW5mby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_ShareButton.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fU2hhcmVCdXR0b24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Product/_SKU_Man_GTIN_Ven.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZHVjdC9fU0tVX01hbl9HVElOX1Zlbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Profile/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZmlsZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Profile/Info.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZmlsZS9JbmZvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Profile/Posts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUHJvZmlsZS9Qb3N0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ReturnRequest/CustomerReturnRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmV0dXJuUmVxdWVzdC9DdXN0b21lclJldHVyblJlcXVlc3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ReturnRequest/ReturnRequest.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmV0dXJuUmVxdWVzdC9SZXR1cm5SZXF1ZXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/Head.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0hlYWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/Header.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0hlYWRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/OldInternetExplorerWarning.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL09sZEludGVybmV0RXhwbG9yZXJXYXJuaW5nLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_AddressAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19BZGRyZXNzQXR0cmlidXRlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_ColumnsOne.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Db2x1bW5zT25lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_ColumnsTwo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Db2x1bW5zVHdvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_CreateOrUpdateAddress.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19DcmVhdGVPclVwZGF0ZUFkZHJlc3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_Notifications.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Ob3RpZmljYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_Print.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19QcmludC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_ProductBox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Qcm9kdWN0Qm94LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_Root.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Sb290LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Shared/_Root.Head.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Sb290LkhlYWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/Cart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L0NhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/EmailWishlist.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L0VtYWlsV2lzaGxpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/EstimateShipping.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L0VzdGltYXRlU2hpcHBpbmcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/FlyoutShoppingCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L0ZseW91dFNob3BwaW5nQ2FydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/OrderSummary.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L09yZGVyU3VtbWFyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/OrderTotals.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L09yZGVyVG90YWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/Wishlist.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L1dpc2hsaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/_ButtonPaymentMethod.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L19CdXR0b25QYXltZW50TWV0aG9kLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/_CheckoutAttributes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L19DaGVja291dEF0dHJpYnV0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/_DiscountBox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L19EaXNjb3VudEJveC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/_EstimateShippingResult.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L19Fc3RpbWF0ZVNoaXBwaW5nUmVzdWx0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/_GiftCardBox.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L19HaWZ0Q2FyZEJveC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/ShoppingCart/_OrderReviewData.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hvcHBpbmdDYXJ0L19PcmRlclJldmlld0RhdGEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Topic/TopicBlock.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVG9waWMvVG9waWNCbG9jay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Topic/TopicDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVG9waWMvVG9waWNEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Vendor/ApplyVendor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmVuZG9yL0FwcGx5VmVuZG9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Vendor/Info.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvVmVuZG9yL0luZm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/Widget/WidgetsByZone.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvV2lkZ2V0L1dpZGdldHNCeVpvbmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/src/Presentation/Nop.Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Nop.Web.Framework</AssemblyName>
+    <OutputType>Library</OutputType>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RootNamespace>Nop.Web.Framework</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App"></FrameworkReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="9.0.0"></PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.SystemWebAdapters" Version="1.4.0"></PackageReference>
+    <PackageReference Include="System.Linq.Dynamic.Core" Version="*"></PackageReference>
+    <PackageReference Include="Microsoft.Bcl.Build" Version="1.0.21"></PackageReference>
+    <PackageReference Include="Autofac" Version="8.4.0"></PackageReference>
+    <PackageReference Include="FluentValidation" Version="12.0.0"></PackageReference>
+    <PackageReference Include="EntityFramework" Version="6.5.1"></PackageReference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4"></PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Libraries/Nop.Core/Nop.Core.csproj"></ProjectReference>
+    <ProjectReference Include="../../Libraries/Nop.Data/Nop.Data.csproj"></ProjectReference>
+    <ProjectReference Include="../../Libraries/Nop.Services/Nop.Services.csproj"></ProjectReference>
+  </ItemGroup>
+</Project>

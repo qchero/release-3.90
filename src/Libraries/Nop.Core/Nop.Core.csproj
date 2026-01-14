@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Nop.Core</AssemblyName>
+    <OutputType>Library</OutputType>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RootNamespace>Nop.Core</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App"></FrameworkReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Infrastructure/NopStarter.cs"></Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config"></None>
+    <None Include="packages.config"></None>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Abstractions" Version="2.3.9"></PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.9"></PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc" Version="2.3.9"></PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.SystemWebAdapters" Version="1.4.0"></PackageReference>
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="*"></PackageReference>
+    <PackageReference Include="System.Runtime.Caching" Version="*"></PackageReference>
+    <PackageReference Include="Autofac" Version="8.4.0"></PackageReference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4"></PackageReference>
+    <PackageReference Include="StackExchange.Redis.StrongName" Version="1.2.6"></PackageReference>
+    <PackageReference Include="AutoMapper" Version="15.1.0"></PackageReference>
+    <PackageReference Include="RedLock.net.StrongName" Version="2.1.0"></PackageReference>
+  </ItemGroup>
+</Project>

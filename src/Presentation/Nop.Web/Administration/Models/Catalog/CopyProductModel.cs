@@ -1,0 +1,22 @@
+using Nop.Web.Framework;
+using Nop.Web.Framework.Mvc;
+using Microsoft.AspNetCore.Mvc;
+
+
+namespace Nop.Admin.Models.Catalog
+{
+    public partial class CopyProductModel : BaseNopEntityModel
+    {
+
+        [NopResourceDisplayName("Admin.Catalog.Products.Copy.Name")]
+        [AllowHtml]
+        public string Name { get; set; }
+
+        [NopResourceDisplayName("Admin.Catalog.Products.Copy.CopyImages")]
+        public bool CopyImages { get; set; }
+
+        [NopResourceDisplayName("Admin.Catalog.Products.Copy.Published")]
+        public bool Published { get; set; }
+
+    }
+}

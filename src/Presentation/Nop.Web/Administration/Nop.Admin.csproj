@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Nop.Admin</AssemblyName>
+    <OutputType>Library</OutputType>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RootNamespace>Nop.Admin</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputPath Condition="'$(Configuration)' == 'Debug'">..\bin\</OutputPath>
+    <OutputPath Condition="'$(Configuration)' == 'Release'">..\bin\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.SystemWebAdapters" Version="1.4.0" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="*" />
+    <PackageReference Include="Microsoft.Bcl.Build" Version="1.0.21" />
+    <PackageReference Include="Autofac" Version="8.4.0" />
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="AutoMapper" Version="15.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../Libraries/Nop.Core/Nop.Core.csproj" />
+    <ProjectReference Include="../../../Libraries/Nop.Data/Nop.Data.csproj" />
+    <ProjectReference Include="../../../Libraries/Nop.Services/Nop.Services.csproj" />
+    <ProjectReference Include="../../Nop.Web.Framework/Nop.Web.Framework.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Content\Roxy_Fileman\tmp\" />
+  </ItemGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

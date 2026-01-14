@@ -1,0 +1,391 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <AssemblyName>Nop.Web</AssemblyName>
+    <FilesToIncludeForPublish>AllFilesInProjectFolder</FilesToIncludeForPublish>
+    <OutputType>Exe</OutputType>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RootNamespace>Nop.Web</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.SystemWebAdapters" Version="1.4.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.0" />
+    <PackageReference Include="Microsoft.AspNet.WebApi" Version="5.2.3" />
+    <PackageReference Include="Microsoft.Bcl.Build" Version="1.0.21" />
+    <PackageReference Include="System.ComponentModel.EventBasedAsync" Version="4.3.0" />
+    <PackageReference Include="System.Dynamic.Runtime" Version="4.3.0" />
+    <PackageReference Include="System.Linq.Queryable" Version="4.3.0" />
+    <PackageReference Include="System.Net.Http" Version="4.3.1" />
+    <PackageReference Include="System.Net.Requests" Version="4.3.0" />
+    <PackageReference Include="Autofac" Version="8.4.0" />
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+    <PackageReference Include="EntityFramework" Version="6.5.1" />
+    <PackageReference Include="MaxMind.GeoIP2" Version="5.3.0" />
+    <PackageReference Include="Microsoft.AspNet.WebApi.Client" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Data.Edm" Version="5.8.5" />
+    <PackageReference Include="Microsoft.Data.OData" Version="5.8.5" />
+    <PackageReference Include="Microsoft.Data.Services.Client" Version="5.8.5" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="StackExchange.Redis.StrongName" Version="1.2.6" />
+    <PackageReference Include="System.Spatial" Version="5.8.5" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../Libraries/Nop.Core/Nop.Core.csproj" />
+    <ProjectReference Include="../../Libraries/Nop.Data/Nop.Data.csproj" />
+    <ProjectReference Include="../../Libraries/Nop.Services/Nop.Services.csproj" />
+    <ProjectReference Include="../Nop.Web.Framework/Nop.Web.Framework.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Global.asax.cs"></Compile>
+    <Compile Remove="Administration/AdminAreaRegistration.cs"></Compile>
+    <Compile Remove="Administration/Helpers/SelectListHelper.cs"></Compile>
+    <Compile Remove="Administration/Helpers/TinyMceHelper.cs"></Compile>
+    <Compile Remove="Administration/Infrastructure/DependencyRegistrar.cs"></Compile>
+    <Compile Remove="Administration/Validators/ValidatorUtilities.cs"></Compile>
+    <Compile Remove="Administration/Properties/AssemblyInfo.cs"></Compile>
+    <Compile Remove="Administration/Extensions/AttributeParserHelper.cs"></Compile>
+    <Compile Remove="Administration/Extensions/MappingExtensions.cs"></Compile>
+    <Compile Remove="Administration/Controllers/JbimagesController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ShoppingCartController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/TemplateController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/RoxyFilemanController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/BlogController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ScheduleTaskController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CommonController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/PreferencesController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ExternalAuthenticationController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/PictureController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/AffiliateController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CampaignController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ShippingController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/OrderController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CustomerRoleController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/LanguageController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CheckoutAttributeController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CategoryController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/MeasureController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ActivityLogController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/TaxController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/DiscountController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/StoreController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/GiftCardController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/LogController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CurrencyController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CountryController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/AddressAttributeController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/SecurityController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/VendorController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ProductController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CustomerController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/HomeController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ProductAttributeController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/PaymentController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/RecurringPaymentController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/SpecificationAttributeController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ReturnRequestController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ForumController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/NewsLetterSubscriptionController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/BaseAdminController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ProductReviewController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/PollController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/TopicController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/QueuedEmailController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/ManufacturerController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/WidgetController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/PluginController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/EmailAccountController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/CustomerAttributeController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/OnlineCustomerController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/MessageTemplateController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/SettingController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/NewsController.cs"></Compile>
+    <Compile Remove="Administration/Controllers/DownloadController.cs"></Compile>
+    <Compile Remove="Administration/Models/Cms/RenderWidgetModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Cms/WidgetModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/OnlineCustomerModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/CustomerModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/CustomerRoleModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/CustomerReportsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/BestCustomerReportLineModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/CustomerAttributeValueModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/RegisteredCustomerReportLineModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/CustomerAddressModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/CustomerListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/BestCustomersReportModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Customers/CustomerAttributeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/CheckoutAttributeValueModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/ReturnRequestListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/NeverSoldReportLineModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/GiftCardListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/ShipmentModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/OrderAddressModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/OrderModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/ShipmentListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/BestsellersReportLineModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/CountryReportModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/OrderIncompleteReportLineModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/CountryReportLineModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/CheckoutAttributeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/OrderListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/RecurringPaymentModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/BestsellersReportModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/OrderAverageReportLineSummaryModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/ReturnRequestModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/NeverSoldReportModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Orders/GiftCardModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Security/PermissionMappingModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Security/PermissionRecordModel.cs"></Compile>
+    <Compile Remove="Administration/Models/News/NewsItemModel.cs"></Compile>
+    <Compile Remove="Administration/Models/News/NewsItemListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/News/NewsCommentModel.cs"></Compile>
+    <Compile Remove="Administration/Models/News/NewsCommentListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Localization/LanguageResourceModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Localization/LanguageModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Localization/LanguageResourcesListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Templates/CategoryTemplateModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Templates/ProductTemplateModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Templates/ManufacturerTemplateModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Templates/TopicTemplateModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Blogs/BlogPostModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Blogs/BlogCommentModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Blogs/BlogCommentListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Blogs/BlogPostListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Vendors/VendorListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Vendors/VendorModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/ReturnRequestActionModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/GeneralCommonSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/StoreScopeConfigurationModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/SettingModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/ForumSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/CatalogSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/ShippingSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/ShoppingCartSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/VendorSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/ModeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/TaxSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/ReturnRequestReasonModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/NewsSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/RewardPointsSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/BlogSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/MediaSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/AllSettingsListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/ProductEditorSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/OrderSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/SortOptionModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Settings/CustomerUserSettingsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Affiliates/AffiliateListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Affiliates/AffiliatedOrderListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Affiliates/AffiliateModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/UrlRecordListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/AddressAttributeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/AddressAttributeValueModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/SystemWarningModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/SearchTermReportLineModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/UrlRecordModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/AddressModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/SystemInfoModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/MaintenanceModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Common/LanguageSelectorModel.cs"></Compile>
+    <Compile Remove="Administration/Models/ShoppingCart/ShoppingCartItemModel.cs"></Compile>
+    <Compile Remove="Administration/Models/ShoppingCart/ShoppingCartModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Tasks/ScheduleTaskModel.cs"></Compile>
+    <Compile Remove="Administration/Models/ExternalAuthentication/AuthenticationMethodModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Forums/ForumGroupModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Forums/ForumModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Directory/CountryModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Directory/MeasureWeightModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Directory/MeasureDimensionModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Directory/StateProvinceModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Directory/CurrencyModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Tax/TaxCategoryModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Tax/TaxProviderModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Home/DashboardModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Home/CommonStatisticsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Home/NopCommerceNewsModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Stores/StoreModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Topics/TopicModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Topics/TopicListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Payments/PaymentMethodRestrictionModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Payments/PaymentMethodModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Logging/LogListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Logging/LogModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Logging/ActivityLogTypeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Logging/ActivityLogModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Logging/ActivityLogSearchModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Discounts/DiscountModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Discounts/DiscountListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Plugins/PluginModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Plugins/MiscPluginModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Plugins/PluginListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Plugins/OfficialFeedListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Shipping/WarehouseModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Shipping/ShippingRateComputationMethodModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Shipping/ProductAvailabilityRangeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Shipping/PickupPointProviderModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Shipping/ShippingMethodModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Shipping/DeliveryDateModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Shipping/ShippingMethodRestrictionModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/QueuedEmailModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/NewsLetterSubscriptionModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/TestMessageTemplateModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/MessageTemplateModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/CampaignListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/EmailAccountModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/QueuedEmailListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/NewsLetterSubscriptionListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/CampaignModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Messages/MessageTemplateListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Polls/PollAnswerModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Polls/PollModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/CategoryModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/BulkEditListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/AddProductAttributeCombinationModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/LowStockProductModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ProductAttributeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ProductSpecificationAttributeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ProductListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ProductAttributeConditionModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ManufacturerModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/SpecificationAttributeOptionModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ProductModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/CategoryListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ManufacturerListModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/SpecificationAttributeModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/BulkEditProductModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/CopyProductModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ProductTagModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ProductReviewModel.cs"></Compile>
+    <Compile Remove="Administration/Models/Catalog/ProductReviewListModel.cs"></Compile>
+    <Compile Remove="Administration/Infrastructure/Mapper/AdminMapperConfiguration.cs"></Compile>
+    <Compile Remove="Administration/Infrastructure/Cache/ModelCacheEventConsumer.cs"></Compile>
+    <Compile Remove="Administration/Validators/Customers/CustomerRoleValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Customers/CustomerAttributeValueValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Customers/CustomerAttributeValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Customers/CustomerValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Orders/CheckoutAttributeValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Orders/CheckoutAttributeValueValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Orders/ReturnRequestValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/News/NewsItemValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Localization/LanguageResourceValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Localization/LanguageValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Templates/ProductTemplateValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Templates/CategoryTemplateValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Templates/TopicTemplateValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Templates/ManufacturerTemplateValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Blogs/BlogPostValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Vendors/VendorValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Settings/SettingValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Settings/ReturnRequestReasonValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Settings/ReturnRequestActionValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Common/AddressValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Common/AddressAttributeValueValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Common/AddressAttributeValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Tasks/ScheduleTaskValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Forums/ForumValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Forums/ForumGroupValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Directory/MeasureDimensionValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Directory/CountryValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Directory/MeasureWeightValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Directory/StateProvinceValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Directory/CurrencyValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Tax/TaxCategoryValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Stores/StoreValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Discounts/DiscountValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Plugins/PluginValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Shipping/ProductAvailabilityRangeValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Shipping/ShippingMethodValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Shipping/DeliveryDateValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Shipping/WarehouseValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Messages/CampaignValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Messages/TestMessageTemplateValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Messages/QueuedEmailValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Messages/EmailAccountValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Messages/NewsLetterSubscriptionValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Messages/MessageTemplateValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Polls/PollAnswerValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Polls/PollValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/ProductAttributeValueModelValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/ProductTagValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/ProductAttributeValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/CategoryValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/SpecificationAttributeValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/PredefinedProductAttributeValueModelValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/SpecificationAttributeOptionValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/ManufacturerValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/ProductValidator.cs"></Compile>
+    <Compile Remove="Administration/Validators/Catalog/ProductReviewValidator.cs"></Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Scripts\jquery-1.10.2.intellisense.js" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <None Include="Scripts\_references.js" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Plugins\bin\" />
+  </ItemGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}" />
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="ExcludeRootBinariesDeployment">
+    <ItemGroup>
+      <RootBinFiles Include="bin\*">
+        <InProject>false</InProject>
+      </RootBinFiles>
+    </ItemGroup>
+    <PropertyGroup>
+      <ExcludeFilesFromDeployment>
+		**\*.Debug.config;
+		**\*.Release.config;
+		**\obj\**;
+		**\bin\*.xml;
+		**\*.cs;
+		**\packages.config;
+		**\*.csproj;
+		**\*.csproj.user;
+		Administration\bin\**;
+		Administration\db_backups\*.bak;
+		App_Data\InstalledPlugins.txt;
+		App_Data\Settings.txt;
+		App_Data\Nop.Db.sdf;
+        App_Data\browscap.crawlersonly.xml;
+		bin\Nop.Admin.dll.config;
+		bin\Nop.Web.dll.config;
+		Content\Files\ExportImport\*.txt;
+		Content\Files\ExportImport\*.xml;
+		Content\Images\Thumbs\*.jpg;
+		Content\Images\Thumbs\*.jpeg;
+		Content\Images\Thumbs\*.png;
+		Content\Images\Thumbs\*.gif;
+		Properties\**\*;
+      </ExcludeFilesFromDeployment>
+    </PropertyGroup>
+    <PropertyGroup>
+      <PluginsBinDirectory>$(ProjectDir)\Plugins\Bin\</PluginsBinDirectory>
+    </PropertyGroup>
+  </Target>
+  <Target Name="ExcludeRootBinariesPackage" DependsOnTargets="ExcludeRootBinariesDeployment" BeforeTargets="ExcludeFilesFromPackage">
+    <ItemGroup>
+      <ExcludeFromPackageFiles Include="$(ExcludeFilesFromDeployment)" />
+    </ItemGroup>
+  </Target>
+  <Target Name="CopySqlCeBinaries">
+    <ItemGroup>
+      <SqlCeBinariesx86 Include="$(ProjectDir)..\..\packages\Microsoft.SqlServer.Compact.4.0.8876.1\NativeBinaries\x86\**\*" />
+      <SqlCeBinariesx64 Include="$(ProjectDir)..\..\packages\Microsoft.SqlServer.Compact.4.0.8876.1\NativeBinaries\amd64\**\*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(SqlCeBinariesx86)" DestinationFolder="$(OutputPath)\x86\%(RecursiveDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(SqlCeBinariesx64)" DestinationFolder="$(OutputPath)\amd64\%(RecursiveDir)" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="CreatePluginsBinDirectory">
+    <MakeDir Directories="$(PluginsBinDirectory)" />
+    <!-- Now copy an empty file from \Content\Files to ensure that \Plugins\bin\ is also deployed-->
+    <Copy SourceFiles="$(ProjectDir)Content\Files\Index.htm" DestinationFolder="$(ProjectDir)Plugins\bin\" ContinueOnError="true" />
+  </Target>
+  <Target Name="AfterBuild" DependsOnTargets="MvcBuildViews">
+    <CallTarget Targets="ExcludeRootBinariesDeployment" />
+    <CallTarget Targets="CopySqlCeBinaries" />
+    <CallTarget Targets="CreatePluginsBinDirectory" />
+  </Target>
+</Project>
